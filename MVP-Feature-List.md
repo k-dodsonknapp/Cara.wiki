@@ -3,7 +3,7 @@
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like asking car questions and liking/disliking answers).
-* Logged in users are directed to their Garage page which displays their questions.
+* Logged in users are directed to their profile page which displays their questions.
 * Logged out users are directed to a page displaying several recent list of questions.
 ***
 ## 2. Hosting on Heroku
@@ -13,14 +13,14 @@
 * Logged in users can edit and delete their own car question.
 * All users can view a sampling of the most recent questions about cars
 ***
-## 4. Carmments
-* Logged in users can post carmments to car questions.
-* Logged in users can edit and delete their own carrments.
+## 4. Comments
+* Logged in users can post comments to car questions.
+* Logged in users can edit and delete their own comments.
 ***
 ## 5. Upvotes/Downvotes
-* Logged in users can upvote/downvote answers to car questions and carmments.
-* Logged in users can remove their own upvote/downvote from car questions and carmments.
-* All users can view how many users have upvoted a car question and carmments. 
+* Logged in users can upvote/downvote answers to car questions and comments.
+* Logged in users can remove their own upvote/downvote from car questions and comments.
+* All users can view how many users have upvoted a car question and comments. 
 ***
 ## 6. Tags
 * Logged in users can add tags to their car questions.
@@ -38,5 +38,5 @@
 ***
 ## 8. Bonus Features
 * Order questions by popularity
-* Reply to carrments with other carmments!
+* Reply to comments with other comments.
 ***
