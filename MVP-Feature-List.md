@@ -13,6 +13,9 @@
 * Logged in users can edit and delete their own car question.
 * All users can view a sampling of the most recent questions about cars
 
+## 4. Answers
+* Logged in users can post answers to car questions.
+
 ## 4. Comments
 * Logged in users can post answers to car questions.
 * Logged in users can edit and delete their own answers.
