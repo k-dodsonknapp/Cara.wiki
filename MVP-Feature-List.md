@@ -6,14 +6,14 @@
 * Logged in users are directed to their Garage page which displays their questions.
 * Logged out users are directed to a page displaying several recent list of questions.
 ***
-2. Hosting on Heroku
+## 2. Hosting on Heroku
 ***
-3. Posting
+## 3. Posting
 * Logged in users can post questions about cars.
 * Logged in users can edit and delete their own car question.
 * All users can view a sampling of the most recent questions about cars
 ***
-4. Carmments
+## 4. Carmments
 * Logged in users can post carmments to car questions.
 * Logged in users can edit and delete their own carrments.
 ***
