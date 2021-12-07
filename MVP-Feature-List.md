@@ -14,8 +14,8 @@
 * All users can view a sampling of the most recent questions about cars
 
 ## 4. Comments
-* Logged in users can post comments to car questions.
-* Logged in users can edit and delete their own comments.
+* Logged in users can post answers to car questions.
+* Logged in users can edit and delete their own answers.
 
 ## 5. Upvotes/Downvotes
 * Logged in users can upvote/downvote answers to car questions and comments.
