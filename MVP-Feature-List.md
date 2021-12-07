@@ -2,13 +2,13 @@
 ***
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (like asking car questions and fauxliking or fauxdisliking posts).
+* Users can't use certain features without logging in (like asking car questions and liking or disliking answers).
 * Logged in users are directed to their Garage page which displays their questions.
 * Logged out users are directed to a page displaying several recent list of questions.
 ***
 ## 2. Hosting on Heroku
 ***
-## 3. Posting
+## 3. Posting Car Questions
 * Logged in users can post questions about cars.
 * Logged in users can edit and delete their own car question.
 * All users can view a sampling of the most recent questions about cars
@@ -17,14 +17,26 @@
 * Logged in users can post carmments to car questions.
 * Logged in users can edit and delete their own carrments.
 ***
-
-
-
-
-
-
-
-
-
-Bonus: Upvotes, order questions by popularity
-Bonus: Replies to comments
+## 5. Upvotes/Downvotes
+* Logged in users can upvote/downvote answers to car questions and carmments.
+* Logged in users can remove their own upvote/downvote from car questions and carmments.
+* All users can view how many users have upvoted a car question and carmments. 
+***
+## 6. Tags
+* Logged in users can add tags to their car questions.
+* All users can click on tags to view a list of recent questions that contain that tag. 
+***
+## 7. Production README
+* An application that is dedicated to questions about cars!
+* How to start development environment 
+* Technologies used
+* Link to live site 
+* Link to Wiki docs 
+* Discussion of two features that show off the team's technical abilities
+* Discussion of both challenges faced and the way the team solved them
+* Code snippets to highlight the best code
+***
+## 8. Bonus Features
+* Order questions by popularity
+* Reply to carrments with other carmments!
+***
