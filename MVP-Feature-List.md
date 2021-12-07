@@ -1,22 +1,22 @@
 ## 1. New account creation, log in, log out, and guest/demo login
-***
+
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like asking car questions and liking/disliking answers).
 * Logged in users are directed to their profile page which displays their questions.
 * Logged out users are directed to a page displaying several recent list of questions.
-***
+
 ## 2. Hosting on Heroku
-***
+
 ## 3. Posting Car Questions
 * Logged in users can post questions about cars.
 * Logged in users can edit and delete their own car question.
 * All users can view a sampling of the most recent questions about cars
-***
+
 ## 4. Comments
 * Logged in users can post comments to car questions.
 * Logged in users can edit and delete their own comments.
-***
+
 ## 5. Upvotes/Downvotes
 * Logged in users can upvote/downvote answers to car questions and comments.
 * Logged in users can remove their own upvote/downvote from car questions and comments.
@@ -25,7 +25,7 @@
 ## 6. Tags
 * Logged in users can add tags to their car questions.
 * All users can click on tags to view a list of recent questions that contain that tag. 
-***
+
 ## 7. Production README
 * An application that is dedicated to questions about cars!
 * How to start development environment 
@@ -35,8 +35,8 @@
 * Discussion of two features that show off the team's technical abilities
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
-***
+
 ## 8. Bonus Features
 * Order questions by popularity
 * Reply to comments with other comments.
-***
+
