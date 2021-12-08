@@ -2,20 +2,24 @@
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in.
-* Logged in users are directed to their user dashboard which displays a feed of questions.
-* Logged out users are directed to a page displaying several recent list of questions.
+* Logged in users are directed to their user dashboard which displays a feed of questions/asked questions by user.
+* Logged out users are directed a sign in/ sign up page. 
 
 ## 2. Hosting on Heroku
 
-## 3. Posting Car Questions
-* Logged in users can post questions about cars.
+## 3. Questions
+* Logged in users can post/add questions about cars.
+* After asking a question redirected to dashboard
 * Logged in users can edit and delete their own car question.
 * All users can view a sampling of the most recent questions about cars
 
 ## 4. Answers
 * Logged in users can post answers to car questions.
 * Logged in users can edit/delete their answers.
-* 
+*
+*
+*
+*
 
 ## 5. Comments
 * Logged in users can post comments to car questions.
