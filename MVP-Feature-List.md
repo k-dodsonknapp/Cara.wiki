@@ -1,5 +1,4 @@
 ## 1. New account creation, log in, log out, and guest/demo login
-
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like asking car questions and liking/disliking answers).
@@ -15,15 +14,12 @@
 
 ## 4. Answers
 * Logged in users can post answers to car questions.
+* Logged in users can edit/delete their answers.
+* 
 
-## 4. Comments
-* Logged in users can post answers to car questions.
-* Logged in users can edit and delete their own answers.
-
-## 5. Upvotes/Downvotes
-* Logged in users can upvote/downvote answers to car questions and comments.
-* Logged in users can remove their own upvote/downvote from car questions and comments.
-* All users can view how many users have upvoted a car question and comments. 
+## 5. Comments
+* Logged in users can post comments to car questions.
+* Logged in users can edit and delete their own comments.
 
 ## 6. Topics
 * Logged in users can add topics to their car questions.
@@ -40,7 +36,13 @@
 * Code snippets to highlight the best code
 
 ## 8. Bonus Features
+# 1. Upvote/Downvote(bonus)
+* Logged in users can upvote/downvote answers to car questions and comments.
+* Logged in users can remove their own upvote/downvote from car questions and comments.
+* All users can view how many users have upvoted a car question and comments.
 * Logged in users can create tags that correlate with their car question
+# 2. Questions by popularity (bonus)
 * Order questions by popularity
+# 3. Reply to comments (bonus)
 * Reply to comments with other comments.
 
