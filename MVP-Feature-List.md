@@ -24,10 +24,13 @@
 * Logged in users can upvote/downvote answers to car questions and comments.
 * Logged in users can remove their own upvote/downvote from car questions and comments.
 * All users can view how many users have upvoted a car question and comments. 
-***
+
 ## 6. Tags
-* Logged in users can add tags to their car questions.
-* All users can click on tags to view a list of recent questions that contain that tag. 
+* Logged in users can create tags that correlate with their car question
+
+## 6. Topics
+* Logged in users can add topics to their car questions.
+* All users can click on topics to view a list of recent questions that contain that topics. 
 
 ## 7. Production README
 * An application that is dedicated to questions about cars!
