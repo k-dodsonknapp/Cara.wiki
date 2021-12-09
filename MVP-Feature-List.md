@@ -16,10 +16,6 @@
 ## 4. Answers
 * Logged in users can post answers to car questions.
 * Logged in users can edit/delete their answers.
-*
-*
-*
-*
 
 ## 5. Comments
 * Logged in users can post comments to car questions.
