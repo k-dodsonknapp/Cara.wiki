@@ -1,6 +1,6 @@
 ## Sign Up
 As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-* When I'm on the /signup page:
+* When I'm on the /users/signup page:
 * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
 * I would like the website to log me in upon successful completion of the sign-up form.
 * So that I can seamlessly access the site's functionality
@@ -10,11 +10,11 @@ As an unregistered and unauthorized user, I want to be able to sign up for the w
 
 ## Log in
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-* When I'm on the /login page:
+* When I'm on the /log-in page:
 * I would like to be able to enter my email and password on a clearly laid out form.
-* I would like the website to log me in upon successful completion of the lob-up form.
+* I would like the website to log me in upon successful completion of the log-in form and be redirected to the questions page /questions.
 * So that I can seamlessly access the site's functionality
-* When I enter invalid data on the log-up form:
+* When I enter invalid data on the log-in form:
 * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my * * valid entries (except my password).
 * So that I can try again without needing to refill forms I entered valid data into.in without needing to * * * * refill forms I entered valid data into.
 
@@ -27,35 +27,49 @@ As an unregistered and unauthorized user, I want to be able to sign up for the w
 ## Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 * While on any page of the site:
-* I can log out of my account and be redirected to a page displaying recent questions.
+* I can log out of my account and be redirected to the dashboard with recent questions.
 * So that I can easily log out to keep my information secure.
 
-# FauxTweets
+# Question/
 
-## Create FauxTweets
+## Create Questions
 
-* As a logged in user, I want to be able to post new FauxTweets.
-* When I'm on the /new-fauxtweet page:
-* I can write and submit a new FauxTweet.
-* So that I can share my thoughts and memes with my friends.
+* As a logged in user, I want to be able to post new questions.
+* When I'm on the /questions page:
+* I can write and submit a new question.
+* So that I can ask questions and get the thoughts of the community.
 
-## Viewing FauxTweets
+## Create Answers
 
-* As a logged in or logged out user, I want to be able to view a selection of the most recent FauxTweets.
+* As a logged in user, I want to be able to post new answers.
+* When I'm on the /questions/:id page:
+* I can write and submit a new answer.
+* So that I can ask answer question and help other in the community.
 
-* When I'm on the /fauxtweets page:
-* I can view the ten most recently posted FauxTweets.
-* So that I can read and interact with the thoughts and memes of my friends.
-* As a logged in or logged out user, I want to be able to view a specific FauxTweet and its associated 
-FauxComments and FauxLikes.
-* When I'm on the /fauxtweets/:id page:
-* I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-* So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+## Create Comments
 
-## Updating FauxTweets
+* As a logged in user, I want to be able to post new comments to answers.
+* When I'm on the /answers/:id page
+* I can write and submit a new comment.
+* So that I can share my comments with the community.
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the * * FauxTweet anywhere that FauxTweet appears.
-* When I'm on the /fauxtweets, /fauxtweets/:id, or /users/:id/fauxtweets pages:
+## Viewing Questions
+
+* As a logged in user, I want to be able to view a selection of the most recent questions.
+* When I'm on the /home page:
+* I can view the ten most recently posted questions.
+* So that I can read and comment on the answers from the community.
+* As a logged in or logged out user, I want to be able to view a specific questions and its associated 
+answers, comments and upvote.
+* When I'm on the /question/:id page:
+* I can view the content of the question, as well as the associated answers, comments and upvotes.
+* So that I can read a comment, and add my own comments and upvotes in the comments.
+
+## Updating Questions
+
+* As a logged in user, I want to be able to edit my questions by clicking an Edit button associated with the 
+question anywhere that question appears.
+* When I'm on the /questions/:id, or /users/:id/questions pages:
 * I can click "Edit" to make permanent changes to FauxTweets I have posted.
 * So that I can fix any errors I make in my FauxTweets.
 
