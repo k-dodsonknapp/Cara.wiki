@@ -1,22 +1,5 @@
 # User-facing routes
 
-## **`/login`** 
-
-### Log in page
-This page displays the log in form 
-> * **`GET /login`**
-> * **`POST /login`**
-
-
-## `/signup`
-This page displays a signup form.
-
-### Sign up page
-> * `GET /signup`
-> * `POST /signup`
-
-Can we combine the two? login and signup to better reflect the web site we are emulating?
-ex.
 ## `/`
 This page would be both the login and signup form for Cara
 > * `GET /` (would render the form for login or signup
