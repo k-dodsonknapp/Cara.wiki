@@ -16,7 +16,8 @@ As an unregistered and unauthorized user, I want to be able to sign up for the w
 * So that I can seamlessly access the site's functionality
 * When I enter invalid data on the log-in form:
 * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my * * valid entries (except my password).
-* So that I can try again without needing to refill forms I entered valid data into.in without needing to * * * * refill forms I entered valid data into.
+* So that I can try again without needing to refill forms I entered valid data into.in without needing to 
+* refill forms I entered valid data into.
 
 ## Demo User
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
