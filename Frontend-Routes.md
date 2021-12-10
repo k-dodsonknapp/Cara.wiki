@@ -8,8 +8,8 @@ This would be the landing page for be both the login and signup forms for Cara
 ## `/home`
 This page displays the ten most recent questions, answers, and upvotes, as well as a navigation bar with logout buttons Each question has an update and delete button if it belongs to the currently logged in user. Logged in users can upvote the questions on this page.
 > * `GET /home`
-> * `POST /questions/:id/upvote? or votes`
-> * `DELETE /questions/:id/upvote? or votes`
+> * `POST /questions
+> * `DELETE /questions/:id
 
 ## `/question`
 This page displays a form with which a logged in user can draft a new Question, as well as a navigation bar with login/signup or logout buttons
