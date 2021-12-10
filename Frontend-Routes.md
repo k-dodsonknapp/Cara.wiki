@@ -22,7 +22,7 @@ This page would be both the login and signup form for Cara
 > * `GET /` (would render the form for login or signup
 > * `POST /`(would submit the login form or sign up form 
 
-## `/home'
+## `/home`
 This page displays the ten most recent questions, answers, and upvotes, as well as a navigation bar with logout buttons Each question has an update and delete button if it belongs to the currently logged in user. Logged in users can upvote the questions on this page.
 > * `GET /home`
 > * `POST /questions/:id/upvote? or votes`
