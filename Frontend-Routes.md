@@ -20,4 +20,4 @@ This page displays a form with which a logged in user can draft a new Question, 
 This page displays individual questions with associated comments, as well as a navigation bar with our logout button. If the logged in user owns the questions, this page also displays an update and delete button. Logged in users can upvote the questions or comments on this page, and can post comments. The logged in owners of those comments can update or delete them.
 > * `GET /questions/:id`
 > * `POST /questions/:id/comments`
-> * `DELETE /questions/:id/comments`
+> * `DELETE /questions/:id/comments/:id`
