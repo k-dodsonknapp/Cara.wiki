@@ -82,7 +82,7 @@
 
 ## Deleting Question
 
-* As a logged in user, I want to be able to delete my question by clicking a Delete button associated with * * 
+* As a logged in user, I want to be able to delete my question by clicking a Delete button associated with 
   the question anywhere that question appears.
   * When I'm on the /questions/:id, or /users/:id/questions pages:
     * I can click "Delete" to permanently delete a question I have posted.
@@ -110,7 +110,7 @@
 
 ## Deleting an Answer
 
-* As a logged in user, I want to be able to delete my answer by clicking a Delete button associated with * * 
+* As a logged in user, I want to be able to delete my answer by clicking a Delete button associated with 
   the question anywhere that question appears.
   * When I'm on the /questions/:id, or /answers/:id pages:
     * I can click "Delete" to permanently delete a answer I have posted.
