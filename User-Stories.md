@@ -112,6 +112,32 @@
 
 * As a logged in user, I want to be able to delete my answer by clicking a Delete button associated with 
   the question anywhere that question appears.
-  * When I'm on the /questions/:id, or /answers/:id pages:
+  * When I'm on the /questions/:id page:
     * I can click "Delete" to permanently delete a answer I have posted.
+    * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+## Viewing a Comment
+
+* As a logged in user, I want to be able to view a selection of the most recent comments to an answer.
+  * When I'm on the /questions/:id page:
+    * I can see the comments associated with the answers to questions.
+    * So that I can read and comment on the answers/comments from the community.
+    * As a logged in or logged out user, I want to be able to view a specific comment.
+    * I can view the content of the question, as well as the associated answers, comments.
+    * So that I can read an answer, add my own answer, and upvotes to the comments of answers.
+
+## Updating a Comment
+
+* As a logged in user, I want to be able to edit my comment by clicking an Edit button associated with the 
+  answer anywhere that question appears.
+  * When I'm on the /questions/:id page:
+    * I can click "Edit" to make permanent changes to a comment I have posted.
+    * So that I can fix any errors I make in my comment.
+
+## Deleting a Comment
+
+* As a logged in user, I want to be able to delete my comment by clicking a Delete button associated with 
+  the comment anywhere that comment appears.
+  * When I'm on the /questions/:id pages:
+    * I can click "Delete" to permanently delete a comment I have posted.
     * So that when I realize I shouldn't have publicly said something, I can easily remove it.
