@@ -1,7 +1,7 @@
 # User-facing routes
 
 ## `/`
-This page would be both the login and signup form for Cara
+This would be the landing page for be both the login and signup forms for Cara
 > * `GET /` (would render the form for login or signup
 > * `POST /`(would submit the login form or sign up form 
 
