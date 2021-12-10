@@ -30,7 +30,10 @@ As an unregistered and unauthorized user, I want to be able to sign up for the w
 * I can log out of my account and be redirected to the dashboard with recent questions.
 * So that I can easily log out to keep my information secure.
 
-# Question/
+# Question
+
+## Searching Questions
+* As a logged in user or logged out user, I want to be able to search a question/topic and be redirected to a list of questions that match my search criteria/topic.
 
 ## Create Questions
 
@@ -65,17 +68,44 @@ answers, comments and upvote.
 * I can view the content of the question, as well as the associated answers, comments and upvotes.
 * So that I can read a comment, and add my own comments and upvotes in the comments.
 
-## Updating Questions
+## Updating Question
 
 * As a logged in user, I want to be able to edit my questions by clicking an Edit button associated with the 
 question anywhere that question appears.
+* When I'm on the /questions/:id page:
+* I can click "Edit" to make permanent changes to questions I have posted.
+* So that I can fix any errors I make in my question.
+
+## Deleting Question
+
+* As a logged in user, I want to be able to delete my question by clicking a Delete button associated with * * the question anywhere that question appears.
 * When I'm on the /questions/:id, or /users/:id/questions pages:
-* I can click "Edit" to make permanent changes to FauxTweets I have posted.
-* So that I can fix any errors I make in my FauxTweets.
+* I can click "Delete" to permanently delete a question I have posted.
+* So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
-## Deleting FauxTweets
+## Viewing an Answer
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with * * the FauxTweet anywhere that FauxTweet appears.
-* When I'm on the /fauxtweets, /fauxtweets/:id, or /users/:id/fauxtweets pages:
-* I can click "Delete" to permanently delete a FauxTweet I have posted.
+* As a logged in user, I want to be able to view a selection of the most recent answers to a questions.
+* When I'm on the /questions/:id page:
+* I can view the ten most recently posted answers.
+* So that I can read and comment on the answers/comments from the community.
+* As a logged in or logged out user, I want to be able to view a specific question and its associated 
+answers, comments and upvote.
+* When I'm on the /question/:id page:
+* I can view the content of the question, as well as the associated answers, comments and upvotes.
+* So that I can read an answer, add my own answer, and upvotes to the comments of answers.
+
+## Updating an Answer
+
+* As a logged in user, I want to be able to edit my answers by clicking an Edit button associated with the 
+question anywhere that question appears.
+* When I'm on the /questions/:id page:
+* I can click "Edit" to make permanent changes to answer I have posted.
+* So that I can fix any errors I make in my answer.
+
+## Deleting an Answer
+
+* As a logged in user, I want to be able to delete my answer by clicking a Delete button associated with * * the question anywhere that question appears.
+* When I'm on the /questions/:id, or /answers/:id pages:
+* I can click "Delete" to permanently delete a answer I have posted.
 * So that when I realize I shouldn't have publicly said something, I can easily remove it.
