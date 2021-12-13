@@ -63,6 +63,8 @@
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
 | name | varchar | not null |
+| userId | integer | not null, foreign key |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
+* `userId` references `users` table
 
