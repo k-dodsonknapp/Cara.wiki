@@ -34,8 +34,6 @@
     * I can log out of my account and be redirected to the dashboard with recent questions.
     * So that I can easily log out to keep my information secure.
 
-# Question
-
 ## Searching Questions
 * As a logged in user or logged out user, I want to be able to search a question/topic and be redirected to a list of questions that match my search criteria/topic.
 
